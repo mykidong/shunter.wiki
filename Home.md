@@ -4,7 +4,7 @@ Shunter is a data delivery platform which supports data flow and simple streamin
 
 ## Conceptual Architecture
 
-![shunter architecture](images/shunter-architecture.jpg)
+![.](images/shunter-architecture.jpg)
 
 
 
