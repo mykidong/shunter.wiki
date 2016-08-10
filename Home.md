@@ -9,11 +9,11 @@ Shunter is a data delivery platform which supports data flow and simple streamin
 
 
 ## Required Features
-* SourceSink: Sources/Sinks should support data stores like DB, File, Elasticsearch, HDFS(Avro, Parquet, JSON, CSV, etc). In particular, most SourceSink should support exactly once semantics.
+* SourceSink: should support data stores like DB, File, Elasticsearch, HDFS(Avro, Parquet, JSON, CSV, etc). In particular, most SourceSink should support exactly once semantics.
 
-* Spiegel(Mirror in German): Spiegel should move data from a data bus to another data bus without data loss.
+* Spiegel(Mirror in German): should move data from a data bus to another data bus without data loss.
 
-* Stream: Stream should support functions like map, filter, aggregation with windows.
+* Stream: should support functions like map, filter, aggregation with windows.
 
 * Flow Control: With drag and drop, data flow should be constructed with ease.
 
