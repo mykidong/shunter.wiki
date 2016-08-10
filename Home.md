@@ -13,6 +13,8 @@ Shunter is a data delivery platform which supports data flow and simple streamin
 
 * Spiegel(Mirror in German): Spiegel should move data from a data bus to another data bus without data lost.
 
+* Stream: Stream should support functions like map, filter, aggregation with windows.
+
 * Flow Control: With drag and drop, data flow should be constructed with ease.
 
 * Metrics Collector: For data process components monitoring, the metrics from the components should be collected in the standard way.
