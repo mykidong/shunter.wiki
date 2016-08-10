@@ -19,7 +19,7 @@ Shunter is a data delivery platform which supports data flow and simple streamin
 
 * Metrics Collector: For data process components monitoring, the metrics from the components should be collected in the standard way(for instance, metrics collected through data bus kafka).
 
-* Docker Control: All the data process components should be run in docker container, where docker containers should be automatically scaled out using tools like ansible, mesos, marathon, swarm, etc.
+* Docker Control: All the data process components should be run in docker container, and the docker containers should be automatically scaled out using tools like ansible, mesos, marathon, swarm, etc.
 
 
 
